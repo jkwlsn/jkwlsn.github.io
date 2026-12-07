@@ -16,51 +16,11 @@ updates:
       semver-patch-days: 3
 
     groups:
-      # Update framework together
-      framework:
-        patterns:
-          - '@astrojs/*'
-          - 'astro'
-          - 'vite'
-          - 'vite-*'
-        update-types:
-          - 'minor'
-          - 'patch'
-
-      tooling:
+      development:
         dependency-type: 'development'
-        patterns:
-          - 'typescript'
-          - '@oxlint/*'
-          - 'vitest'
-          - '@vitest/*'
-          - 'playwright'
-          - '@playwright/*'
-        update-types:
-          - 'minor'
-          - 'patch'
 
-      production-minor:
+      production:
         dependency-type: 'production'
-        update-types:
-          - 'minor'
-          - 'patch'
-
-      development-minor:
-        dependency-type: 'development'
-        update-types:
-          - 'minor'
-          - 'patch'
-
-      production-major:
-        dependency-type: 'production'
-        update-types:
-          - 'major'
-
-      development-major:
-        dependency-type: 'development'
-        update-types:
-          - 'major'
 
     labels:
       - 'dependencies'
